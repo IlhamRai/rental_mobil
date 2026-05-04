@@ -46,7 +46,7 @@ if(!isset($_SESSION['login'])){
                 <h2 class="text-3xl font-bold text-gray-800">Selamat Datang</h2>
                 <p class="text-gray-500 mt-2">Silakan login untuk melanjutkan</p>
             </div>
-            <form method="POST" class="space-y-4">
+            <form method="POST" class="space-y-4">.
                 <div>
                     <label class="block text-gray-700 font-medium mb-2">Username</label>
                     <div class="relative">
